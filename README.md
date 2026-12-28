@@ -2,7 +2,7 @@
 
 Control a PreSonus StudioLive Series III mixer from an Elgato Stream Deck or Stream Deck +, over USB.
 
-Not made or supported by PreSonus or Elgato.
+**This is an unofficial plugin. It is not made, endorsed or supported by PreSonus, Fender or Elgato.** It relies on PreSonus and Elgato software that can change at any time. An update from any of these companies could break some features or stop the plugin from working entirely, and a fix may not be possible.
 
 ## What you need
 
