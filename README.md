@@ -38,6 +38,9 @@ The monitor and headphone outputs have their own level on the mixer, so they don
 version showed up to about 18 dB more than the plugin near the bottom of the fader, and updating to 5.1.1 fixed it. Other
 older versions may do the same.
 
+**UC Surface stops working after the PC sleeps:** its meters stop, and its faders no longer change the sound. Restart Universal
+Control. This happened on a StudioLive 16R with or without the Stream Deck app running, and the plugin kept working.
+
 For anything else, see the [support page](https://picomoose.github.io/#sl3), which also has the form for reporting a problem.
 Include your mixer model, its firmware version and what the plugin's settings panel says.
 
