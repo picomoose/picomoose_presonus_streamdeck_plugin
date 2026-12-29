@@ -1,4 +1,4 @@
-# StudioLive for Stream Deck
+# picomoose's SL III Plugin
 
 Control a PreSonus StudioLive Series III mixer from an Elgato Stream Deck or Stream Deck +, over USB.
 
@@ -19,10 +19,14 @@ Control a PreSonus StudioLive Series III mixer from an Elgato Stream Deck or Str
 
 Download the `.streamDeckPlugin` file and double-click it.
 
+If you installed an earlier version, called StudioLive, uninstall it first in the Stream Deck app under Preferences >
+Plugins. The two would both control the mixer. Your controls need to be added again.
+
 ## What it does
 
 - Channel levels, mutes, solos, sends, pan and stereo width, in Main or in any mix
 - Mix and Main levels and mutes, with a lock on Main
+- Levels shown in dB or as a percentage of fader travel
 - A key that switches one dial between level, pan and width
 - Shows changes made on the mixer or in Universal Control as they happen
 
