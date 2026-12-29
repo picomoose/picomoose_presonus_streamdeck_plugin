@@ -14,7 +14,7 @@ Control a PreSonus StudioLive Series III mixer from an Elgato Stream Deck or Str
 ## Download
 
 - [**Latest release**](../../releases/latest): the version to use.
-- [**Unstable build**](../../releases/tag/unstable): the newest test version, replaced about once a week. It may not work
+- [**Unstable build**](../../releases/tag/unstable): the newest test version, replaced up to once a night. It may not work
   properly.
 
 Download the `.streamDeckPlugin` file and double-click it.
