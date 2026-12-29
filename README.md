@@ -1,4 +1,4 @@
-# picomoose's SL III Plugin
+# SL III Control
 
 Control a PreSonus StudioLive Series III mixer from an Elgato Stream Deck or Stream Deck +, over USB.
 
