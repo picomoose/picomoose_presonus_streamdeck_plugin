@@ -38,6 +38,7 @@ The monitor and headphone outputs have their own level on the mixer, so they don
 version showed up to about 18 dB more than the plugin near the bottom of the fader, and updating to 5.1.1 fixed it. Other
 older versions may do the same.
 
-For anything else, open an [issue](../../issues) with your mixer model, its firmware version and what the plugin's settings panel says.
+For anything else, see the [support page](https://picomoose.github.io/#sl3), which also has the form for reporting a problem.
+Include your mixer model, its firmware version and what the plugin's settings panel says.
 
 You may install and use the plugin for free. The source code is not included.
