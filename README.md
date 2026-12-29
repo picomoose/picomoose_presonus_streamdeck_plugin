@@ -26,9 +26,18 @@ Plugins. The two would both control the mixer. Your controls need to be added ag
 
 - Channel levels, mutes, solos, sends, pan and stereo width, in Main or in any mix
 - Mix and Main levels and mutes, with a lock on Main
-- Levels shown in dB or as a percentage of fader travel
+- Levels and dial steps in dB or as a percentage of fader travel
 - A key that switches one dial between level, pan and width
 - Shows changes made on the mixer or in Universal Control as they happen
+
+### New in 0.7, in the unstable build for now
+
+- DCA levels and mutes, in Main or in any mix
+- The digital and FX returns, and the aux and tape inputs of mixers that have them, controlled like channels. The aux and
+  tape inputs have not been tested yet
+- Level, pan and width keys that repeat their step while you hold them, at a speed you choose
+- Steps in dB that grow at low levels, the way the fader's own scale does, if you choose it
+- Numbers in your PC's regional format, with a decimal comma or a point
 
 The monitor and headphone outputs have their own level on the mixer, so they don't follow the Main level or mute.
 
