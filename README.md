@@ -36,6 +36,12 @@ Plugins. The two would both control the mixer. Your controls need to be added ag
 - Numbers in your PC's regional format, with a decimal comma or a point
 - Shows changes made on the mixer or in Universal Control as they happen
 
+Only in the unstable build for now:
+
+- Automation keys that move up to eight levels, pans, mutes and solos with one press, instantly or over time, and a reversed
+  copy that brings them back. This has not been tried on a real mixer yet. The [unstable build's page](../../releases/tag/unstable)
+  has a guide
+
 The monitor and headphone outputs have their own level on the mixer, so they don't follow the Main level or mute.
 
 ## Problems
