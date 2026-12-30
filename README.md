@@ -8,8 +8,8 @@ Control a PreSonus StudioLive Series III mixer from an Elgato Stream Deck or Str
 
 - A Windows PC with the mixer connected by USB, and PreSonus Universal Control installed. It doesn't have to be open.
 - The Elgato Stream Deck app.
-- One StudioLive Series III mixer connected at a time. It has been tested on a StudioLive 16R. Other models should work, but
-  have not been tested.
+- One StudioLive Series III mixer connected at a time. It has been tested on a StudioLive 16R, and an early user
+  tested it with a 32SC. Other models should work, but have not been tested.
 
 ## Download
 
