@@ -34,17 +34,13 @@ Plugins. The two would both control the mixer. Your controls need to be added ag
 - Level, pan and width keys that repeat their step while you hold them, at a speed you choose
 - Automation keys that move up to twelve levels, pans, mutes and solos with one press, at once or over time, and a reversed
   copy that brings them back. The [release notes](../../releases/latest) have a guide
+- Fader sets: capture the levels, mutes and pans of Main or an aux mix in an Automation key's settings, and recall them at
+  once or with a fade
+- Mixer scene keys that recall a scene saved on the mixer, and can load its project first
+- The level and mute of the talkback channel
 - A key that switches one dial between level, pan and width
 - Numbers in your PC's regional format, with a decimal comma or a point
 - Shows changes made on the mixer or in Universal Control as they happen
-
-Only in the unstable build for now, and not confirmed on a real mixer yet:
-
-- Fader sets: capture the levels, mutes and pans of Main or an aux mix in an Automation key's settings, and recall them at
-  once or with a fade. The [unstable build's page](../../releases/tag/unstable)
-  has a guide
-- Mixer scene keys that recall a scene saved on the mixer, and can load its project first
-- The talkback channel
 
 The monitor and headphone outputs have their own level on the mixer, so they don't follow the Main level or mute.
 
