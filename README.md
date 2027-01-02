@@ -57,7 +57,7 @@ older versions may do the same.
 **UC Surface stops working after the PC sleeps:** its meters stop, and its faders no longer change the sound. Restart Universal
 Control. This happened on a StudioLive 16R with or without the Stream Deck app running, and the plugin kept working.
 
-For anything else, see the [support page](https://picomoose.github.io/#sl3), which also has the form for reporting a problem.
+For anything else, see the [support page](https://picomoose.kylesproductlab.com/#sl3), which also has the form for reporting a problem.
 Include your mixer model, its firmware version and what the plugin's settings panel says.
 
 You may install and use the plugin for free. The source code is not included.
